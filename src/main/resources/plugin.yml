@@ -1,0 +1,6 @@
+name: AntiBackdoor
+main: com.example.antibackdoor.AntiBackdoor
+version: 1.0
+api-version: 1.21
+author: QUAN
+description: Detect and block backdoor commands
